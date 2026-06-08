@@ -1,0 +1,147 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+
+body.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 28px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 6px;
+    color: #555;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 11px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.login-container input:focus,
+.login-container select:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 4px;
+}
+
+.login-container button:hover {
+    background: #5568d3;
+}
+
+
+.error {
+    color: #c0392b;
+    text-align: center;
+    margin-bottom: 15px;
+    background: #fadbd8;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.success {
+    color: #1e8449;
+    text-align: center;
+    margin-bottom: 15px;
+    background: #d5f4e6;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.link a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+
+
+.navbar {
+    background: #1a252f !important;
+    padding: 12px 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: white !important;
+}
+
+.table-bordered th,
+.table-bordered td {
+    vertical-align: middle;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+.card-header h5 {
+    font-size: 16px;
+}
+
+pre {
+    font-size: 12px;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
